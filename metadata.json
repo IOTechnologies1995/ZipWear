@@ -1,0 +1,6 @@
+{
+  "name": "ZipWear",
+  "description": "Analyzes live local weather by zip code and recommends layered daily outfits, fabrics, and gear.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

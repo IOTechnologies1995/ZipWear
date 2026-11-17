@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">ZipWear</string>
+    <string name="tagline">Weather-aware daily outfit advisor</string>
+    <string name="zip_input_label">Enter Zip Code</string>
+    <string name="zip_input_placeholder">e.g. 10001, 94107, or postal code</string>
+    <string name="analyze_button">Analyze</string>
+    <string name="clear_input_cd">Clear zip code</string>
+    <string name="search_zip_cd">Search weather for zip code</string>
+    <string name="settings_cd">Comfort and unit preferences</string>
+    <string name="refresh_cd">Refresh forecast</string>
+    <string name="welcome_banner_cd">Illustration of morning sky and curated seasonal wardrobe</string>
+    <string name="welcome_title">Dress for the whole day, not just this hour</string>
+    <string name="welcome_subtitle">Enter any zip code to inspect temperature swings, rain windows, wind chill, and UV levels — then get a tailored outfit blueprint.</string>
+    <string name="try_popular_zips">Try a zip code</string>
+    <string name="recent_zips_label">Recent areas</string>
+    <string name="today_tab">Today</string>
+    <string name="tomorrow_tab">Tomorrow</string>
+    <string name="loading_weather">Analyzing local forecast &amp; layering conditions…</string>
+    <string name="retry_button">Try Again</string>
+    <string name="error_invalid_zip">Please enter a valid 5-digit US zip code or postal code (at least 3 characters).</string>
+    <string name="error_zip_not_found">We couldn\'t find that zip code. Double-check the digits or try a nearby city.</string>
+    <string name="error_network">Unable to reach the weather service. Check your connection and try again.</string>
+    <string name="hourly_outlook_title">Day-Long Temperature &amp; Rain Curve</string>
+    <string name="outfit_blueprint_title">Recommended Outfit</string>
+    <string name="day_parts_title">How to Adapt Through the Day</string>
+    <string name="packing_checklist_title">Before You Head Out</string>
+    <string name="preferences_title">Fit &amp; Comfort Preferences</string>
+    <string name="preferences_style_label">Occasion &amp; Style</string>
+    <string name="preferences_thermal_label">Thermal Sensitivity</string>
+    <string name="preferences_unit_label">Temperature Unit</string>
+    <string name="done_button">Done</string>
+    <string name="use_gps_cd">Use GPS to detect current zip code</string>
+    <string name="use_gps_chip">Use current GPS</string>
+    <string name="detecting_gps_location">Detecting your GPS location &amp; zip code…</string>
+    <string name="location_permission_denied">Location permission was denied. Grant location access in Settings or enter a zip code manually.</string>
+</resources>
